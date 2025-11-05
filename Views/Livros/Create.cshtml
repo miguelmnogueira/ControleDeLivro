@@ -1,0 +1,40 @@
+﻿@model Livro
+<h2>Criação de Livro</h2>
+
+<form asp-action="Create" method="post">
+	<div class="">
+		<label for="Name">Nome do Livro</label>
+		<input type="text" class="form-control" asp-for="Title" />
+		<span asp-validation-for="Title" class="text-danger"></span>
+	</div>
+
+	<div class="">
+		<label for="Author">Autor</label>
+		<input type="text" class="form-control" asp-for="Author" />
+		<span asp-validation-for="Author" class="text-danger"></span>
+	</div>
+
+	<div class="">
+		<label for="PublishedYear">Ano Publicado</label>
+		<input type="number" class="form-control" asp-for="PublishedYear" />
+		<span asp-validation-for="PublishedYear" class="text-danger"></span>
+	</div>
+
+	<div class="">
+		<label for="Amount">Estoque</label>
+		<input type="number" class="form-control" asp-for="Amount" />
+		<span asp-validation-for="Amount" class="text-danger"></span>
+	</div>
+
+	<div class="">
+		<label for="CategoriaId">CategoriaId</label>
+		<select class="form-control" asp-for="CategoriaId" asp-items="ViewBag.Categorias">
+			<option value="">-- Selecione uma Categoria --</option>
+		</select>
+	</div>
+
+	<div class=" mt-4">
+		<a asp-action="Index" class="btn btn-secondary">Voltar</a>
+		<button type="submit" class="btn btn-primary">+ Criar Livro</button>
+	</div>
+</form>

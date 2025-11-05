@@ -1,0 +1,16 @@
+﻿@model Categoria
+<h2>Edição de Categoria</h2>
+
+<form asp-action="Edit" method="post">
+	<div class="form-control">
+		<label for="Name">Nome da Categoria</label>
+		<input type="text" id="Name" name="Name" class="form-control" asp-for="Name" />
+		<span asp-validation-for="Name" class="text-danger"></span>
+		<br />
+		<div>
+			<a asp-action="Index" class="btn btn-secondary">Voltar</a>
+			<button type="submit" class="btn btn-primary">Salvar Alterações</button>
+		</div>
+
+	</div>
+</form>
